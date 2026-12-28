@@ -1,6 +1,6 @@
 # Ahmad Faraz Khan — Senior Full-Stack AI Engineer
 
-I build production AI systems: Agentic AI / RAG / MCP, Computer Vision, and full-stack products (FastAPI · React · Laravel). 124+ public projects, shipping daily, open to remote roles worldwide.
+I build production AI systems: Agentic AI / RAG / MCP, Computer Vision, and full-stack products (FastAPI · React · Laravel). 124+ public projects, shipping daily, open to roles worldwide.
 
 ## Featured projects
 - **ForwardForge AI** — free Forward Deployed Engineer agent OS: assign a task, specialist agents plan, build, vision-verify and ship with human approval. 4 languages, voice-to-type, no paid API key needed. https://github.com/AhmadFarazKha/forwardforge-ai
@@ -16,4 +16,4 @@ Python · FastAPI · LangGraph · MCP · YOLO/OpenCV · React · Laravel · MLOp
 ## Contact
 - Portfolio: https://ahmadfarazkha.github.io/
 - LinkedIn: https://www.linkedin.com/in/ahmad-faraz-khan-803394172
-- Location: Islamabad, Pakistan — open to remote roles worldwide
+- Location: Islamabad, Pakistan — open to roles worldwide
