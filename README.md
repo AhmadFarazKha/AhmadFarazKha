@@ -1,3 +1,5 @@
+![Ahmad Faraz Khan — Senior Full-Stack AI Engineer](banner.webp)
+
 # Ahmad Faraz Khan — Senior Full-Stack AI Engineer
 
 I build production AI systems: Agentic AI / RAG / MCP, Computer Vision, and full-stack products (FastAPI · React · Laravel). 124+ public projects, shipping daily, open to roles worldwide.
